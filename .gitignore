@@ -37,3 +37,11 @@ ehthumbs.db
 Thumbs.db
 config.bat
 node_modules
+
+# secrets (never commit)
+.env
+.env.*
+!.env.example
+access.md
+ACCESS.md
+serviceAccount*.json
